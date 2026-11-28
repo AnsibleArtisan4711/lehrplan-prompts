@@ -1,5 +1,10 @@
 # Änderungen
 
+## 2026-11-28 (A01 gepusht)
+
+- A01 steht auf `gepusht`: Die Übungsreihe liegt in `client-hardware-uebungen/betriebssysteme`. Das Feld `ordner` ist gesetzt, die README-Tabellen wurden mit `python tools/build_prompts.py` neu erzeugt.
+- Der Lehrplan wurde von AnsibleArtisan4711 noch nicht fachlich geprüft. Ausgeführt wurde nur im Cloud-Container, nicht unter Windows; Nichtausführbares ist im Kurs unter `befehle-nicht-bestaetigt.md` und `lehrplan-korrekturen.md` gekennzeichnet.
+
 ## 2026-11-28 (A01 ausgearbeitet)
 
 - Neu: `lehrplaene/A01-betriebssysteme.md` (12 Module, 106 UE zu 45 Minuten) aus dem Excel-Lehrplan „Betriebssysteme“. A01 steht auf `Lehrplan erstellt`; auf `gepusht` (mit `ordner`) wird er gesetzt, wenn die Übungsreihe in `client-hardware-uebungen` liegt.
