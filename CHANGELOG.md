@@ -1,5 +1,14 @@
 # Änderungen
 
+## 2026-11-28 (A01 ausgearbeitet)
+
+- Neu: `lehrplaene/A01-betriebssysteme.md` (12 Module, 106 UE zu 45 Minuten) aus dem Excel-Lehrplan „Betriebssysteme“. A01 steht auf `Lehrplan erstellt`; auf `gepusht` (mit `ordner`) wird er gesetzt, wenn die Übungsreihe in `client-hardware-uebungen` liegt.
+- Der Lehrplan wurde zusammen mit der Übungsreihe aus denselben Daten erzeugt; die Summen der Unterrichtseinheiten, die Zahl der Kontrollfragen und die wortgleichen Aufgabentexte wurden per Skript geprüft (365 Prüfungen bestanden).
+- Rahmen unverändert aus dem Excel: 12 Module, 96 Lerneinheiten, Prioritäten (1: Module 1 bis 6, 9, 10 und 12 mit 80 UE; 2: Module 7, 8 und 11 mit 26 UE; keine Priorität 3). Nur die Einheitenstunden der Module 3, 9, 10, 11 und 12 sind von 1,2 auf 1,25 UE angehoben, damit sie die Modulsumme von 10 UE ergeben (Excel summiert 9,6).
+- Quellen: Es wurde keine externe Quelle gelesen, nur der Excel-Lehrplan. Herstellerfristen (Support-Enden) und Normenstände werden bewusst nicht genannt; Modul 12 zeigt die Methode, sie mit Abrufdatum einzutragen.
+- Prüfstand ehrlich: Die Skripte liefen in einem Cloud-Container (Ubuntu 24.04.5, root) mit QEMU/OVMF/GRUB (Mini-System), Dateisystemen, cgroups, Namensräumen, apt-Archiv, rsyslog, AIDE, cryptsetup (nur Header) und Ansible lokal. Es lief kein Windows und kein PowerShell; LVM, mdadm, IPv6 und `tc netem` fehlen im Container. Nichtausführbares ist im Kurs als „nicht ausgeführt“ gekennzeichnet.
+- Der Lehrplan wurde von AnsibleArtisan4711 noch nicht fachlich geprüft.
+
 ## 2026-11-27 (A19 gepusht)
 
 - A19 steht auf `gepusht`: Die Übungsreihe liegt in `netzwerk-und-firewall-uebungen/cisco-ccna`. Das Feld `ordner` ist gesetzt, die README-Tabellen wurden mit `python tools/build_prompts.py` neu erzeugt.

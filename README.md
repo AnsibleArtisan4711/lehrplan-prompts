@@ -16,7 +16,7 @@ Jeder Prompt füllt nur die Variablen des Kurses aus: Fokus-Technologien, Vorken
 Priorität A: zuerst, größte Lücke. Priorität B: wichtig. Priorität C: Vertiefung, optional. Die Tabelle wird vom Skript erzeugt; nicht von Hand ändern.
 
 <!-- TABELLE-START -->
-Stand der 242 Kurse: 165 offen, 0 Lehrplan erstellt, 0 aufbereitet, 77 gepusht.
+Stand der 242 Kurse: 164 offen, 1 Lehrplan erstellt, 0 aufbereitet, 77 gepusht.
 
 Bedeutung der Status:
 
@@ -104,7 +104,7 @@ Spalte „Repository“: bei vorhandenem Kursordner (Feld `ordner`) der Link dar
 | 71 | A | Netzwerkdienste und Firewall | DHCP-Grundlagen und -Betrieb (Windows-Server und ISC Kea) | gepusht | [P71](prompts/P71-dhcp-grundlagen-und-betrieb.md) | [P71](lehrplaene/P71-dhcp-grundlagen-und-betrieb.md) | [netzwerkdienste-uebungen/dhcp-grundlagen-und-betrieb](https://github.com/AnsibleArtisan4711/netzwerkdienste-uebungen/tree/main/dhcp-grundlagen-und-betrieb) |
 | 72 | A | IT-Betrieb und Prozesse | Weiterbildung IT-Systemtechnik (Querschnitt nach der Lehre) | gepusht | [P72](prompts/P72-weiterbildung-it-systemtechnik.md) | [P72](lehrplaene/P72-weiterbildung-it-systemtechnik.md) | [it-betrieb-uebungen/weiterbildung-it-systemtechnik](https://github.com/AnsibleArtisan4711/it-betrieb-uebungen/tree/main/weiterbildung-it-systemtechnik) |
 | 73 | C | Zusatz | Bewerbungstraining für IT-Berufe | gepusht | [P73](prompts/P73-bewerbungstraining-fuer-it-berufe.md) | [P73](lehrplaene/P73-bewerbungstraining-fuer-it-berufe.md) | [it-betrieb-uebungen/bewerbungstraining-fuer-it-berufe](https://github.com/AnsibleArtisan4711/it-betrieb-uebungen/tree/main/bewerbungstraining-fuer-it-berufe) |
-| 74 | C | Windows, Client & Betriebssysteme | Betriebssysteme | offen | [A01](prompts/A01-betriebssysteme.md) | – | `client-hardware-uebungen` (geplant) |
+| 74 | C | Windows, Client & Betriebssysteme | Betriebssysteme | Lehrplan erstellt | [A01](prompts/A01-betriebssysteme.md) | [A01](lehrplaene/A01-betriebssysteme.md) | `client-hardware-uebungen` (geplant) |
 | 75 | C | Windows, Client & Betriebssysteme | CompTIA A+ | offen | [A02](prompts/A02-comptia-a-plus.md) | – | `client-hardware-uebungen` (geplant) |
 | 76 | C | Windows, Client & Betriebssysteme | Microsoft MD-102 | offen | [A03](prompts/A03-microsoft-md-102.md) | – | `client-hardware-uebungen` (geplant) |
 | 77 | C | Windows, Client & Betriebssysteme | Microsoft Windows Server Hybrid Administrator | offen | [A04](prompts/A04-microsoft-windows-server-hybrid-administrator.md) | – | `windows-server-uebungen` (geplant) |

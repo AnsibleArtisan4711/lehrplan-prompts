@@ -1252,7 +1252,7 @@
     "themen": "Einordnung und Architektur von Betriebssystemen; Hardwarebezug, Bootprozess und Startumgebung; Installation, Partitionierung und Dateisysteme; Prozesse, Threads und CPU-Scheduling; Speicherverwaltung und I/O; Benutzer, Gruppen und Zugriffskontrolle; Dienste, Pakete und Software-Lifecycle; Netzwerkgrundlagen im Betriebssystem; Monitoring, Logging und Troubleshooting; Security, Hardening und Compliance; Automation, Scripting und Konfigurationsmanagement; Backup, Migration, Recovery und Lifecycle",
     "abgrenzung": "",
     "hinweis": "Versions-, Lizenz- und Supportstände mit Stand nennen; kennzeichne Unsicherheit; Menünamen und Befehle nicht erfinden.",
-    "status": "offen",
+    "status": "Lehrplan erstellt",
     "labor": "1x Windows-11-Client-VM; 1x Windows-Server-VM; privater Hyper-V-Switch ohne Verbindung zum Heimnetz",
     "repo": "client-hardware-uebungen"
   },
