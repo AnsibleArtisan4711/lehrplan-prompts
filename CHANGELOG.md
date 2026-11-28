@@ -1,5 +1,10 @@
 # Änderungen
 
+## 2026-11-28 (A04, A08, A12, A22 und A23 gepusht)
+
+- A04, A08, A12, A22 und A23 stehen auf `gepusht`: Die Übungsreihen liegen in A23 in `netzwerk-und-firewall-uebungen/netzwerktechnik`; A22 in `netzwerk-und-firewall-uebungen/firewall-netzwerkdesign-und-dmz`; A04 in `windows-server-uebungen/windows-server-hybrid-administrator`; A08 in `cloud-identitaet-uebungen/conditional-access`; A12 in `cloud-identitaet-uebungen/microsoft-ms-102`. Das Feld `ordner` ist gesetzt, die README-Tabellen wurden mit `python tools/build_prompts.py` neu erzeugt.
+- Die Lehrpläne wurden von AnsibleArtisan4711 noch nicht fachlich geprüft. A04, A08 und A12 sind Python-Modelle und nicht auf Windows, Entra ID oder Microsoft 365 ausgeführt; A22 und A23 liefen im Cloud-Container, nicht auf Netzwerk- oder Firewall-Hardware; Nichtausführbares ist im Kurs unter `befehle-nicht-bestaetigt.md` und `lehrplan-korrekturen.md` gekennzeichnet.
+
 ## 2026-11-28 (A04, A08, A12, A22 und A23 ausgearbeitet)
 
 - Neu: Lehrpläne `A23-netzwerktechnik.md` (12 Module, 116 UE); `A22-firewall-netzwerkdesign-und-dmz.md` (15 Module, 181,75 UE); `A04-microsoft-windows-server-hybrid-administrator.md` (12 Module, 115 UE); `A08-conditional-access.md` (12 Module, 105 UE); `A12-microsoft-ms-102.md` (12 Module, 114 UE), jeweils zu 45 Minuten je UE, aus den Excel-Lehrplänen. Die Kurse stehen auf `Lehrplan erstellt`; auf `gepusht` (mit `ordner`) werden sie gesetzt, wenn die Übungsreihen in den Repositories `netzwerk-und-firewall-uebungen`, `windows-server-uebungen` und `cloud-identitaet-uebungen` liegen.
