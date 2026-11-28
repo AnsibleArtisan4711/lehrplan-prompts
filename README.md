@@ -16,7 +16,7 @@ Jeder Prompt füllt nur die Variablen des Kurses aus: Fokus-Technologien, Vorken
 Priorität A: zuerst, größte Lücke. Priorität B: wichtig. Priorität C: Vertiefung, optional. Die Tabelle wird vom Skript erzeugt; nicht von Hand ändern.
 
 <!-- TABELLE-START -->
-Stand der 242 Kurse: 164 offen, 0 Lehrplan erstellt, 0 aufbereitet, 78 gepusht.
+Stand der 242 Kurse: 159 offen, 5 Lehrplan erstellt, 0 aufbereitet, 78 gepusht.
 
 Bedeutung der Status:
 
@@ -107,15 +107,15 @@ Spalte „Repository“: bei vorhandenem Kursordner (Feld `ordner`) der Link dar
 | 74 | C | Windows, Client & Betriebssysteme | Betriebssysteme | gepusht | [A01](prompts/A01-betriebssysteme.md) | [A01](lehrplaene/A01-betriebssysteme.md) | [client-hardware-uebungen/betriebssysteme](https://github.com/AnsibleArtisan4711/client-hardware-uebungen/tree/main/betriebssysteme) |
 | 75 | C | Windows, Client & Betriebssysteme | CompTIA A+ | offen | [A02](prompts/A02-comptia-a-plus.md) | – | `client-hardware-uebungen` (geplant) |
 | 76 | C | Windows, Client & Betriebssysteme | Microsoft MD-102 | offen | [A03](prompts/A03-microsoft-md-102.md) | – | `client-hardware-uebungen` (geplant) |
-| 77 | C | Windows, Client & Betriebssysteme | Microsoft Windows Server Hybrid Administrator | offen | [A04](prompts/A04-microsoft-windows-server-hybrid-administrator.md) | – | `windows-server-uebungen` (geplant) |
+| 77 | C | Windows, Client & Betriebssysteme | Microsoft Windows Server Hybrid Administrator | Lehrplan erstellt | [A04](prompts/A04-microsoft-windows-server-hybrid-administrator.md) | [A04](lehrplaene/A04-microsoft-windows-server-hybrid-administrator.md) | `windows-server-uebungen` (geplant) |
 | 78 | C | Windows, Client & Betriebssysteme | Weiterbildung IT Systemtechnik | offen | [A05](prompts/A05-weiterbildung-it-systemtechnik.md) | – | `it-betrieb-uebungen` (geplant) |
 | 79 | C | Windows, Client & Betriebssysteme | Windows Autopilot | offen | [A06](prompts/A06-windows-autopilot.md) | – | `client-hardware-uebungen` (geplant) |
 | 80 | C | Windows, Client & Betriebssysteme | Windows Server 2025 | offen | [A07](prompts/A07-windows-server-2025.md) | – | `windows-server-uebungen` (geplant) |
-| 81 | C | Identität, Zugriff & Microsoft 365 | Conditional Access (CA) | offen | [A08](prompts/A08-conditional-access.md) | – | `cloud-identitaet-uebungen` (geplant) |
+| 81 | C | Identität, Zugriff & Microsoft 365 | Conditional Access (CA) | Lehrplan erstellt | [A08](prompts/A08-conditional-access.md) | [A08](lehrplaene/A08-conditional-access.md) | `cloud-identitaet-uebungen` (geplant) |
 | 82 | C | Identität, Zugriff & Microsoft 365 | LDAP | offen | [A09](prompts/A09-ldap.md) | – | `windows-server-uebungen` (geplant) |
 | 83 | C | Identität, Zugriff & Microsoft 365 | MFA und Passwordless | offen | [A10](prompts/A10-mfa-und-passwordless.md) | – | `cloud-identitaet-uebungen` (geplant) |
 | 84 | C | Identität, Zugriff & Microsoft 365 | Microsoft Defender | offen | [A11](prompts/A11-microsoft-defender.md) | – | `cloud-identitaet-uebungen` (geplant) |
-| 85 | C | Identität, Zugriff & Microsoft 365 | Microsoft MS-102 | offen | [A12](prompts/A12-microsoft-ms-102.md) | – | `cloud-identitaet-uebungen` (geplant) |
+| 85 | C | Identität, Zugriff & Microsoft 365 | Microsoft MS-102 | Lehrplan erstellt | [A12](prompts/A12-microsoft-ms-102.md) | [A12](lehrplaene/A12-microsoft-ms-102.md) | `cloud-identitaet-uebungen` (geplant) |
 | 86 | C | Identität, Zugriff & Microsoft 365 | Microsoft SC-300 | offen | [A13](prompts/A13-microsoft-sc-300.md) | – | `cloud-identitaet-uebungen` (geplant) |
 | 87 | C | Identität, Zugriff & Microsoft 365 | Privileged Identity Management | offen | [A14](prompts/A14-privileged-identity-management.md) | – | `cloud-identitaet-uebungen` (geplant) |
 | 88 | C | Linux & Open Source | LPIC-1 | gepusht | [A15](prompts/A15-lpic-1.md) | [A15](lehrplaene/A15-lpic-1.md) | [linux-uebungen/lpic-1](https://github.com/AnsibleArtisan4711/linux-uebungen/tree/main/lpic-1) |
@@ -125,8 +125,8 @@ Spalte „Repository“: bei vorhandenem Kursordner (Feld `ordner`) der Link dar
 | 92 | C | Netzwerk & Netzwerkdienste | Cisco CCNA | gepusht | [A19](prompts/A19-cisco-ccna.md) | [A19](lehrplaene/A19-cisco-ccna.md) | [netzwerk-und-firewall-uebungen/cisco-ccna](https://github.com/AnsibleArtisan4711/netzwerk-und-firewall-uebungen/tree/main/cisco-ccna) |
 | 93 | C | Netzwerk & Netzwerkdienste | DNS Security (DNSSEC) | offen | [A20](prompts/A20-dns-security.md) | – | `netzwerkdienste-uebungen` (geplant) |
 | 94 | C | Netzwerk & Netzwerkdienste | E-Mail-Routing, SMTP und Mail Security | offen | [A21](prompts/A21-e-mail-routing-smtp-und-mail-security.md) | – | `e-mail-uebungen` (geplant) |
-| 95 | C | Netzwerk & Netzwerkdienste | Firewall, Netzwerkdesign und DMZ | offen | [A22](prompts/A22-firewall-netzwerkdesign-und-dmz.md) | – | `netzwerk-und-firewall-uebungen` (geplant) |
-| 96 | C | Netzwerk & Netzwerkdienste | Netzwerktechnik | offen | [A23](prompts/A23-netzwerktechnik.md) | – | `netzwerk-und-firewall-uebungen` (geplant) |
+| 95 | C | Netzwerk & Netzwerkdienste | Firewall, Netzwerkdesign und DMZ | Lehrplan erstellt | [A22](prompts/A22-firewall-netzwerkdesign-und-dmz.md) | [A22](lehrplaene/A22-firewall-netzwerkdesign-und-dmz.md) | `netzwerk-und-firewall-uebungen` (geplant) |
+| 96 | C | Netzwerk & Netzwerkdienste | Netzwerktechnik | Lehrplan erstellt | [A23](prompts/A23-netzwerktechnik.md) | [A23](lehrplaene/A23-netzwerktechnik.md) | `netzwerk-und-firewall-uebungen` (geplant) |
 | 97 | C | Netzwerk & Netzwerkdienste | Open-Source-Firewalls (IPFire und OPNsense) | offen | [A24](prompts/A24-open-source-firewalls.md) | – | `netzwerk-und-firewall-uebungen` (geplant) |
 | 98 | C | Netzwerk & Netzwerkdienste | Traffic Analysis (NetFlow, Wireshark, tcpdump) | offen | [A25](prompts/A25-traffic-analysis.md) | – | `netzwerk-und-firewall-uebungen` (geplant) |
 | 99 | C | IT-Sicherheit & Compliance | CompTIA Security+ | offen | [A26](prompts/A26-comptia-security-plus.md) | – | `it-sicherheit-uebungen` (geplant) |

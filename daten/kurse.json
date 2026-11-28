@@ -1301,7 +1301,7 @@
     "themen": "Windows Server Hybrid Administrator Grundlagen; Identity Infrastructure mit AD DS und Hybrid Identity; Group Policy, Security Principals und Administration; Hybrid Server Management mit Azure Services; Virtualisierung, Azure VMs und Containers; On-Premises und Hybrid Networking Infrastructure; Storage and File Services Hybrid; Secure Windows Server Infrastructures; High Availability für Windows Server; Disaster Recovery und Backup; Migration, Upgrade, Monitoring und Troubleshooting; Windows Server Hybrid Administrator Exam Readiness",
     "abgrenzung": "Teilweise abgedeckt durch bestehende Kurse oder Übungen: P60 Failover-Clustering und Hochverfügbarkeit; P61 Windows Admin Center; P13 Windows-Server-Härtung; dort behandelte Inhalte nur kurz verweisen.",
     "hinweis": "Versions-, Lizenz- und Supportstände mit Stand nennen; kennzeichne Unsicherheit; Menünamen und Befehle nicht erfinden.",
-    "status": "offen",
+    "status": "Lehrplan erstellt",
     "labor": "1x Domain Controller; 1x Windows-Server-VM; 1x Windows-11-Client-VM; privater Hyper-V-Switch ohne Verbindung zum Heimnetz",
     "repo": "windows-server-uebungen"
   },
@@ -1365,7 +1365,7 @@
     "themen": "Grundlagen, Zero-Trust-Architektur und CA-Design; Identität, Benutzergruppen und privilegierter Zugriff; Authentifizierung, MFA und Authentication Strengths; Cloud Apps, Ressourcen und Zugriffskontexte; Gerätezustand, Plattformen und Intune-Compliance; Netzwerk, Standort und Legacy Authentication; Risiko, Identity Protection und adaptive Policies; Session Controls, Defender for Cloud Apps und Token-Schutz; Betrieb, Monitoring, Logging und Troubleshooting; Governance, Compliance und Policy-Standards; Automation, Microsoft Graph und Infrastructure as Code; Migration, Kosten, Resilienz und BCDR",
     "abgrenzung": "Teilweise abgedeckt durch bestehende Kurse oder Übungen: P28 Entra ID und Hybrid-Identität; dort behandelte Inhalte nur kurz verweisen.",
     "hinweis": "Versions-, Lizenz- und Supportstände mit Stand nennen; kennzeichne Unsicherheit; Menünamen und Befehle nicht erfinden.",
-    "status": "offen",
+    "status": "Lehrplan erstellt",
     "labor": "1x Microsoft-365-Testtenant (Test- oder Entwicklerlizenz); 1x Windows-11-Client-VM",
     "repo": "cloud-identitaet-uebungen"
   },
@@ -1429,7 +1429,7 @@
     "themen": "Microsoft 365 Administrator: Architektur und Rollen; Identität mit Microsoft Entra ID; Zugriffsschutz und Conditional Access; Microsoft 365 Apps und Clientbereitstellung; Exchange Online Administration; SharePoint Online und OneDrive; Microsoft Teams Administration; Endpoint Management und Gerätebetrieb; Security Operations und Defender XDR; Compliance, Information Protection und Governance; Monitoring, Troubleshooting und Betrieb; Automation, Migration, Kosten und BCDR",
     "abgrenzung": "",
     "hinweis": "Versions-, Lizenz- und Supportstände mit Stand nennen; kennzeichne Unsicherheit; Menünamen und Befehle nicht erfinden. Prüfungsinhalte nach der aktuellen Prüfungsbeschreibung des Herstellers mit Stand nennen; keine Prüfungsfragen oder Prüfungsdumps wiedergeben.",
-    "status": "offen",
+    "status": "Lehrplan erstellt",
     "labor": "1x Microsoft-365-Testtenant (Test- oder Entwicklerlizenz); 1x Windows-11-Client-VM",
     "repo": "cloud-identitaet-uebungen"
   },
@@ -1593,7 +1593,7 @@
     "themen": "Grundlagen, Sicherheitszielbild und Firewall-Rolle; Netzwerkgrundlagen für Firewalling; Regelwerke, Policies und Rule Design; DMZ-Konzepte und Perimeterdesign; NAT, Port Forwarding und Publishing; Zonen, Segmentierung und Zero-Trust-Bezug; VPN, Remote Access und Site-to-Site-Kopplung; Next-Generation Firewall und Security Services; Services in der DMZ und Publishing-Patterns; Cloud, Container und hybride Firewall-Modelle; Monitoring, Logging und Traffic-Analyse; High Availability, Performance und Skalierung; Change Management, Compliance und Audit; Praxislabs und typische Fehlerbilder; Automation, Migration, Kosten und Roadmap",
     "abgrenzung": "Teilweise abgedeckt durch bestehende Kurse oder Übungen: P08 Firewall mit OPNsense; dort behandelte Inhalte nur kurz verweisen.",
     "hinweis": "Versions-, Lizenz- und Supportstände mit Stand nennen; kennzeichne Unsicherheit; Menünamen und Befehle nicht erfinden.",
-    "status": "offen",
+    "status": "Lehrplan erstellt",
     "labor": "mehrere virtuelle Router, Switches und Linux-VMs oder ein Netzwerksimulator; privater Hyper-V-Switch ohne Verbindung zum Heimnetz",
     "repo": "netzwerk-und-firewall-uebungen"
   },
@@ -1609,7 +1609,7 @@
     "themen": "Grundlagen, Netzwerkmodelle und Zielbild; Ethernet, Switching und Layer-2-Betrieb; IP-Adressierung, Subnetting und IPv6; Routing, Gateways und Pfadsteuerung; VLANs, Trunks und Segmentierung; Dienste DHCP DNS NTP und Verzeichnisintegration; Wireless LAN und Access-Netze; Netzwerksicherheit, Firewalling und NAC; Monitoring, Logging und Traffic Analysis; High Availability, Redundanz und Performance; Cloud, SD-WAN und moderne Netzwerkarchitekturen; Dokumentation, Automation, Migration und Roadmap",
     "abgrenzung": "",
     "hinweis": "Versions-, Lizenz- und Supportstände mit Stand nennen; kennzeichne Unsicherheit; Menünamen und Befehle nicht erfinden.",
-    "status": "offen",
+    "status": "Lehrplan erstellt",
     "labor": "mehrere virtuelle Router, Switches und Linux-VMs oder ein Netzwerksimulator; privater Hyper-V-Switch ohne Verbindung zum Heimnetz",
     "repo": "netzwerk-und-firewall-uebungen"
   },

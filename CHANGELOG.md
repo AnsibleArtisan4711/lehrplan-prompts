@@ -1,5 +1,14 @@
 # Änderungen
 
+## 2026-11-28 (A04, A08, A12, A22 und A23 ausgearbeitet)
+
+- Neu: Lehrpläne `A23-netzwerktechnik.md` (12 Module, 116 UE); `A22-firewall-netzwerkdesign-und-dmz.md` (15 Module, 181,75 UE); `A04-microsoft-windows-server-hybrid-administrator.md` (12 Module, 115 UE); `A08-conditional-access.md` (12 Module, 105 UE); `A12-microsoft-ms-102.md` (12 Module, 114 UE), jeweils zu 45 Minuten je UE, aus den Excel-Lehrplänen. Die Kurse stehen auf `Lehrplan erstellt`; auf `gepusht` (mit `ordner`) werden sie gesetzt, wenn die Übungsreihen in den Repositories `netzwerk-und-firewall-uebungen`, `windows-server-uebungen` und `cloud-identitaet-uebungen` liegen.
+- Die Lehrpläne wurden zusammen mit den Übungsreihen aus denselben Daten erzeugt; die Summen der Unterrichtseinheiten, die Zahl der Kontrollfragen und die wortgleichen Aufgabentexte wurden per Skript geprüft (A23 370, A22 479, A04 359, A08 363, A12 363 Prüfungen bestanden).
+- Rahmen unverändert aus dem Excel: Module, Reihenfolge, Prioritäten und UE-Summen je Modul. Die Einheitentitel im Excel sind schematisch („Name: Beschreibung“); die Aufgaben konkretisieren sie. Einheitenstunden mit mehr als zwei Nachkommastellen (A22) sind auf zwei Stellen verteilt, die Modulsummen sind unverändert (siehe `lehrplan-korrekturen.md` im Kurs).
+- Prüfstand ehrlich: A23 im Cloud-Container (Ubuntu 24.04.5, root) mit Linux-Namensräumen ausgeführt, nicht auf Netzwerkhardware; Funk, 802.1X, LACP, Cloud und SD-WAN sind Rechnung oder Modell. A22 im Cloud-Container (Ubuntu 24.04.5, root) mit Linux-Werkzeugen für Zonen, DMZ, NAT, VPN und Hochverfügbarkeit ausgeführt, nicht auf Firewall-Hardware; Inline-IPS, IPsec, Zustandsabgleich, Cloud, Kubernetes, SIEM und Herstellerprodukte sind Rechnung oder Modell. A04 Python-Modelle mit erfundenen Daten; es lief kein Windows, kein Active Directory, kein Azure und kein PowerShell. A08 Python-Modelle mit einem vereinfachten Lernmodell der Richtlinienauswertung und erfundenen Daten; es lief kein Entra ID, kein Microsoft 365, kein Intune und kein PowerShell. A12 Python-Modelle mit erfundenen Daten (einzelne echte Auswertungen von Textdateien); es lief kein Microsoft 365, kein Entra ID, kein Exchange Online, kein Intune und kein PowerShell; ob MS-102 aktuell ist, wurde nicht geprüft. Aussagen zu Microsoft-Diensten sind Fachwissen und nicht bestätigt.
+- Quellen: Es wurde keine externe Quelle gelesen, nur die Excel-Lehrpläne; Prüfungsfragen werden nicht wiedergegeben. Ob die Prüfung MS-102 aktuell ist und welche Themen sie hat, wurde nicht geprüft.
+- Die Lehrpläne wurden von AnsibleArtisan4711 noch nicht fachlich geprüft.
+
 ## 2026-11-28 (A01 gepusht)
 
 - A01 steht auf `gepusht`: Die Übungsreihe liegt in `client-hardware-uebungen/betriebssysteme`. Das Feld `ordner` ist gesetzt, die README-Tabellen wurden mit `python tools/build_prompts.py` neu erzeugt.
