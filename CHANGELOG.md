@@ -1,5 +1,10 @@
 # Änderungen
 
+## 2026-11-29 (A26, A11, N33 und N34 gepusht)
+
+- A26, A11, N33 und N34 stehen auf `gepusht`: Die Übungsreihen liegen in A26 in `it-sicherheit-uebungen/comptia-security-plus`; A11 in `cloud-identitaet-uebungen/microsoft-defender`; N33 in `it-betrieb-uebungen/jira-service-management`; N34 in `it-betrieb-uebungen/servicenow`. Das Feld `ordner` ist gesetzt, die README-Tabellen wurden mit `python tools/build_prompts.py` neu erzeugt.
+- Die Lehrpläne wurden von AnsibleArtisan4711 noch nicht fachlich geprüft. A11, N33 und N34 sind Python-Modelle und nicht auf Microsoft Defender, Jira Service Management oder ServiceNow ausgeführt; A26 lief im Cloud-Container mit echten Werkzeugen auf dem Loopback, ohne SIEM und ohne EDR.
+
 ## 2026-11-29 (A26, A11, N33 und N34 ausgearbeitet)
 
 - Neu: Lehrpläne `A26-comptia-security-plus.md` (12 Module, 110 UE); `A11-microsoft-defender.md` (12 Module, 110 UE); `N33-jira-service-management.md` (12 Module, 87 UE); `N34-servicenow.md` (12 Module, 92 UE), jeweils zu 45 Minuten je UE, aus den Excel-Lehrplänen. Die Kurse stehen auf `Lehrplan erstellt`; auf `gepusht` (mit `ordner`) werden sie gesetzt, wenn die Übungsreihen in den Repositories `it-sicherheit-uebungen`, `cloud-identitaet-uebungen` und `it-betrieb-uebungen` liegen.
