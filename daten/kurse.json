@@ -1415,7 +1415,7 @@
     "themen": "Grundlagen, Architektur und Defender-XDR-Zielbild; Defender for Endpoint und Endpoint Security; Defender Vulnerability Management und Exposure; Defender for Office 365 und Collaboration Security; Defender for Identity und Identitätsschutz; Defender for Cloud Apps und SaaS Security; Defender for Cloud und Cloud Workload Protection; Incident Management und Automated Response; Advanced Hunting, KQL und Threat Hunting; Governance, RBAC, Compliance und Betriebsmodell; Automation, APIs, Sentinel und SOAR; Migration, Kosten, Resilienz und BCDR",
     "abgrenzung": "",
     "hinweis": "Versions-, Lizenz- und Supportstände mit Stand nennen; kennzeichne Unsicherheit; Menünamen und Befehle nicht erfinden.",
-    "status": "offen",
+    "status": "Lehrplan erstellt",
     "labor": "1x Microsoft-365-Testtenant (Test- oder Entwicklerlizenz); 1x Windows-11-Client-VM",
     "repo": "cloud-identitaet-uebungen"
   },
@@ -1662,7 +1662,7 @@
     "themen": "Security+ Grundlagen und Security Concepts; Threats, Attacks und Vulnerabilities; Vulnerability Management und Mitigations; Security Architecture und Secure Design; Network Security und Infrastructure Hardening; Identity, Access Management und Authentication; Endpoint, Application und Data Security; Security Operations und Monitoring; Incident Response, Forensics und Recovery; Governance, Risk und Compliance; BCDR, Security Program und Management Oversight; Security+ Exam Readiness und Abschluss-Lab",
     "abgrenzung": "Teilweise abgedeckt durch bestehende Kurse oder Übungen: P12 IT-Sicherheitsgrundlagen; P16 Kryptografie, Zertifikate und TLS; dort behandelte Inhalte nur kurz verweisen.",
     "hinweis": "Versions-, Lizenz- und Supportstände mit Stand nennen; kennzeichne Unsicherheit; Menünamen und Befehle nicht erfinden. Prüfungsinhalte nach der aktuellen Prüfungsbeschreibung des Herstellers mit Stand nennen; keine Prüfungsfragen oder Prüfungsdumps wiedergeben.",
-    "status": "offen",
+    "status": "Lehrplan erstellt",
     "labor": "1x Linux-Server-VM; 1x Windows-11-Client-VM; 1x Angriffs-VM (nur im isolierten Labor); privater Hyper-V-Switch ohne Verbindung zum Heimnetz",
     "repo": "it-sicherheit-uebungen"
   },
@@ -2638,7 +2638,7 @@
     "themen": "Jira Service Management (JSM) und ITSM Grundlagen; Serviceprojekte, Rollen und Betriebsmodell; Portal, Request Types und Formulare; Queues, SLAs und Automatisierung; Wissensmanagement mit Confluence; Incident und Major Incident Management in JSM; Problem-, Change- und Release-Workflows; Assets (CMDB) und Service Mapping; Reporting, Dashboards und Service Reviews; Integrationen, APIs und Observability; Security, Compliance und Governance; Skalierung, Betrieb, Migration und Continuous Improvement",
     "abgrenzung": "Teilweise abgedeckt durch bestehende Kurse oder Übungen: P42 Ticketsysteme in der Praxis; dort behandelte Inhalte nur kurz verweisen.",
     "hinweis": "Versions-, Lizenz- und Supportstände mit Stand nennen; kennzeichne Unsicherheit; Menünamen und Befehle nicht erfinden.",
-    "status": "offen",
+    "status": "Lehrplan erstellt",
     "labor": "1x Linux-Server-VM oder Testinstanz des Anbieters; Fallstudien und Vorlagen mit fiktiven Unternehmen",
     "repo": "it-betrieb-uebungen"
   },
@@ -2654,7 +2654,7 @@
     "themen": "ServiceNow Plattform-Übersicht und ITSM Einordnung; Instance, Architektur und Deployment; Datenmodell: Tabellen, CMDB-Grundlagen und Datenqualität; UI/UX: Listen, Formulare, Service Portal und UX; ITSM Kernprozesse in ServiceNow; Service Catalog, Request Fulfillment und Knowledge; Automation: Flow Designer, IntegrationHub und Orchestrierung; Scripting und App Engine; Security, Zugriff, Compliance und Governance; Integrationen, APIs und Observability; Reporting, Performance Analytics und Service Reviews; Lifecycle: Updates, Releases, Migration und BCDR",
     "abgrenzung": "",
     "hinweis": "Versions-, Lizenz- und Supportstände mit Stand nennen; kennzeichne Unsicherheit; Menünamen und Befehle nicht erfinden.",
-    "status": "offen",
+    "status": "Lehrplan erstellt",
     "labor": "1x Linux-Server-VM oder Testinstanz des Anbieters; Fallstudien und Vorlagen mit fiktiven Unternehmen",
     "repo": "it-betrieb-uebungen"
   },

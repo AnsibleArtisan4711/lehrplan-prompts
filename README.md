@@ -16,7 +16,7 @@ Jeder Prompt füllt nur die Variablen des Kurses aus: Fokus-Technologien, Vorken
 Priorität A: zuerst, größte Lücke. Priorität B: wichtig. Priorität C: Vertiefung, optional. Die Tabelle wird vom Skript erzeugt; nicht von Hand ändern.
 
 <!-- TABELLE-START -->
-Stand der 242 Kurse: 159 offen, 0 Lehrplan erstellt, 0 aufbereitet, 83 gepusht.
+Stand der 242 Kurse: 155 offen, 4 Lehrplan erstellt, 0 aufbereitet, 83 gepusht.
 
 Bedeutung der Status:
 
@@ -114,7 +114,7 @@ Spalte „Repository“: bei vorhandenem Kursordner (Feld `ordner`) der Link dar
 | 81 | C | Identität, Zugriff & Microsoft 365 | Conditional Access (CA) | gepusht | [A08](prompts/A08-conditional-access.md) | [A08](lehrplaene/A08-conditional-access.md) | [cloud-identitaet-uebungen/conditional-access](https://github.com/AnsibleArtisan4711/cloud-identitaet-uebungen/tree/main/conditional-access) |
 | 82 | C | Identität, Zugriff & Microsoft 365 | LDAP | offen | [A09](prompts/A09-ldap.md) | – | `windows-server-uebungen` (geplant) |
 | 83 | C | Identität, Zugriff & Microsoft 365 | MFA und Passwordless | offen | [A10](prompts/A10-mfa-und-passwordless.md) | – | `cloud-identitaet-uebungen` (geplant) |
-| 84 | C | Identität, Zugriff & Microsoft 365 | Microsoft Defender | offen | [A11](prompts/A11-microsoft-defender.md) | – | `cloud-identitaet-uebungen` (geplant) |
+| 84 | C | Identität, Zugriff & Microsoft 365 | Microsoft Defender | Lehrplan erstellt | [A11](prompts/A11-microsoft-defender.md) | [A11](lehrplaene/A11-microsoft-defender.md) | `cloud-identitaet-uebungen` (geplant) |
 | 85 | C | Identität, Zugriff & Microsoft 365 | Microsoft MS-102 | gepusht | [A12](prompts/A12-microsoft-ms-102.md) | [A12](lehrplaene/A12-microsoft-ms-102.md) | [cloud-identitaet-uebungen/microsoft-ms-102](https://github.com/AnsibleArtisan4711/cloud-identitaet-uebungen/tree/main/microsoft-ms-102) |
 | 86 | C | Identität, Zugriff & Microsoft 365 | Microsoft SC-300 | offen | [A13](prompts/A13-microsoft-sc-300.md) | – | `cloud-identitaet-uebungen` (geplant) |
 | 87 | C | Identität, Zugriff & Microsoft 365 | Privileged Identity Management | offen | [A14](prompts/A14-privileged-identity-management.md) | – | `cloud-identitaet-uebungen` (geplant) |
@@ -129,7 +129,7 @@ Spalte „Repository“: bei vorhandenem Kursordner (Feld `ordner`) der Link dar
 | 96 | C | Netzwerk & Netzwerkdienste | Netzwerktechnik | gepusht | [A23](prompts/A23-netzwerktechnik.md) | [A23](lehrplaene/A23-netzwerktechnik.md) | [netzwerk-und-firewall-uebungen/netzwerktechnik](https://github.com/AnsibleArtisan4711/netzwerk-und-firewall-uebungen/tree/main/netzwerktechnik) |
 | 97 | C | Netzwerk & Netzwerkdienste | Open-Source-Firewalls (IPFire und OPNsense) | offen | [A24](prompts/A24-open-source-firewalls.md) | – | `netzwerk-und-firewall-uebungen` (geplant) |
 | 98 | C | Netzwerk & Netzwerkdienste | Traffic Analysis (NetFlow, Wireshark, tcpdump) | offen | [A25](prompts/A25-traffic-analysis.md) | – | `netzwerk-und-firewall-uebungen` (geplant) |
-| 99 | C | IT-Sicherheit & Compliance | CompTIA Security+ | offen | [A26](prompts/A26-comptia-security-plus.md) | – | `it-sicherheit-uebungen` (geplant) |
+| 99 | C | IT-Sicherheit & Compliance | CompTIA Security+ | Lehrplan erstellt | [A26](prompts/A26-comptia-security-plus.md) | [A26](lehrplaene/A26-comptia-security-plus.md) | `it-sicherheit-uebungen` (geplant) |
 | 100 | C | IT-Sicherheit & Compliance | Cyber-Angriffe und Verteidigung | offen | [A27](prompts/A27-cyber-angriffe-und-verteidigung.md) | – | `it-sicherheit-uebungen` (geplant) |
 | 101 | C | IT-Sicherheit & Compliance | DSGVO | offen | [A28](prompts/A28-dsgvo.md) | – | `it-betrieb-uebungen` (geplant) |
 | 102 | C | IT-Sicherheit & Compliance | Incident Response | offen | [A29](prompts/A29-incident-response.md) | – | `it-sicherheit-uebungen` (geplant) |
@@ -190,8 +190,8 @@ Spalte „Repository“: bei vorhandenem Kursordner (Feld `ordner`) der Link dar
 | 157 | C | Datenbanken | MongoDB | offen | [N30](prompts/N30-mongodb.md) | – | `datenbanken-uebungen` (geplant) |
 | 158 | C | Datenbanken | Redis | offen | [N31](prompts/N31-redis.md) | – | `datenbanken-uebungen` (geplant) |
 | 159 | C | ITSM, Assets & Lieferanten | Anwendungssupport | offen | [N32](prompts/N32-anwendungssupport.md) | – | `it-betrieb-uebungen` (geplant) |
-| 160 | C | ITSM, Assets & Lieferanten | Jira Service Management | offen | [N33](prompts/N33-jira-service-management.md) | – | `it-betrieb-uebungen` (geplant) |
-| 161 | C | ITSM, Assets & Lieferanten | ServiceNow | offen | [N34](prompts/N34-servicenow.md) | – | `it-betrieb-uebungen` (geplant) |
+| 160 | C | ITSM, Assets & Lieferanten | Jira Service Management | Lehrplan erstellt | [N33](prompts/N33-jira-service-management.md) | [N33](lehrplaene/N33-jira-service-management.md) | `it-betrieb-uebungen` (geplant) |
+| 161 | C | ITSM, Assets & Lieferanten | ServiceNow | Lehrplan erstellt | [N34](prompts/N34-servicenow.md) | [N34](lehrplaene/N34-servicenow.md) | `it-betrieb-uebungen` (geplant) |
 | 162 | C | ITSM, Assets & Lieferanten | Vendor Management und Lizenzmanagement | offen | [N35](prompts/N35-vendor-management-und-lizenzmanagement.md) | – | `it-betrieb-uebungen` (geplant) |
 | 163 | C | Hardware, Geräte & Elektro | Arduino | offen | [N36](prompts/N36-arduino.md) | – | `client-hardware-uebungen` (geplant) |
 | 164 | C | Hardware, Geräte & Elektro | Elektrotechnik, Strom und Sicherheit | offen | [N37](prompts/N37-elektrotechnik-strom-und-sicherheit.md) | – | `client-hardware-uebungen` (geplant) |
