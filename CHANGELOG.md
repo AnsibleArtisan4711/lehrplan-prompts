@@ -1,5 +1,10 @@
 # Änderungen
 
+## 2026-12-03 (P74, P75, A10 und F49 gepusht)
+
+- P74, P75, A10 und F49 stehen auf `gepusht`: Die Übungsreihen liegen in P74 in `cloud-identitaet-uebungen/sharepoint-online-administration-und-support`; P75 in `cloud-identitaet-uebungen/microsoft-365-anwendersupport`; A10 in `cloud-identitaet-uebungen/mfa-und-passwordless`; F49 in `it-betrieb-uebungen/kundenorientierung`. Das Feld `ordner` ist gesetzt, die README-Tabellen wurden mit `python tools/build_prompts.py` neu erzeugt.
+- Der Prüfstand ist unverändert (siehe Eintrag „ausgearbeitet“): nichts in einem Tenant oder an Geräten ausgeführt, keine fachliche Prüfung durch AnsibleArtisan4711.
+
 ## 2026-12-03 (P74, P75, A10 und F49 ausgearbeitet)
 
 - Neu: Lehrpläne `P74-sharepoint-online-administration-und-support.md` (8 Module, 48 UE), `P75-microsoft-365-anwendersupport.md` (8 Module, 45 UE), `A10-mfa-und-passwordless.md` (8 Module, 33 UE) und `F49-kundenorientierung.md` (8 Module, 32 UE), jeweils zu 45 Minuten je UE. P74 und P75 sind neu in `daten/kurse.json`; alle vier stehen auf `Lehrplan erstellt`. Die Übungsreihen liegen lokal in `cloud-identitaet-uebungen` (P74, P75, A10) und `it-betrieb-uebungen` (F49) und sind noch nicht gepusht.

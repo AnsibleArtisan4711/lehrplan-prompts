@@ -1252,9 +1252,10 @@
     "themen": "Grundlagen: Sites, Bibliotheken, Listen und Zusammenhänge; Sites anlegen und strukturieren; Berechtigungen; Freigeben und externer Zugriff; Dokumente: Versionen, Wiederherstellung, Metadaten; Synchronisation und typische Störungen; Admin Center, Speicher und PowerShell; Fehlersuche und Abschlussprojekt mit Support-Tickets",
     "abgrenzung": "",
     "hinweis": "Versions-, Lizenz- und Supportstände mit Stand nennen; kennzeichne Unsicherheit; Menünamen und Befehle nicht erfinden.",
-    "status": "Lehrplan erstellt",
+    "status": "gepusht",
     "labor": "1x Microsoft-365-Testtenant (Test- oder Entwicklerlizenz); 1x Windows-11-Client-VM; Webbrowser",
-    "repo": "cloud-identitaet-uebungen"
+    "repo": "cloud-identitaet-uebungen",
+    "ordner": "sharepoint-online-administration-und-support"
   },
   {
     "id": "P75",
@@ -1268,9 +1269,10 @@
     "themen": "Support-Grundlagen: Dienste, Rollen und Dienststatus; Konten, Lizenzen und Anmeldung; Microsoft 365 Apps: Aktivierung, Updates, Reparatur; Outlook und Postfächer; Microsoft Teams; OneDrive und Synchronisation; Mobile Geräte und Sicherheitsfälle; Abschlussprojekt: Ticket-Tag bei der Kranich Bürotechnik",
     "abgrenzung": "",
     "hinweis": "Versions-, Lizenz- und Supportstände mit Stand nennen; kennzeichne Unsicherheit; Menünamen und Befehle nicht erfinden.",
-    "status": "Lehrplan erstellt",
+    "status": "gepusht",
     "labor": "1x Microsoft-365-Testtenant (Test- oder Entwicklerlizenz); 1x Windows-11-Client-VM mit Office-Apps; Webbrowser",
-    "repo": "cloud-identitaet-uebungen"
+    "repo": "cloud-identitaet-uebungen",
+    "ordner": "microsoft-365-anwendersupport"
   },
   {
     "id": "A01",
@@ -1431,9 +1433,10 @@
     "themen": "Grundlagen von MFA und Passwordless; Authentication Methods Policy und Registrierung; Microsoft Authenticator und klassische MFA; Passkeys und FIDO2 Security Keys; Windows Hello for Business; Certificate-Based Authentication und Smartcards; Conditional Access und Authentication Strengths; Betrieb, Monitoring und Reporting; Security, Hardening und Angriffsschutz; Governance, Compliance und Standards; Automation, Graph API und IaC; Migration, Kosten, Adoption und BCDR",
     "abgrenzung": "Teilweise abgedeckt durch bestehende Kurse oder Übungen: P28 Entra ID und Hybrid-Identität; dort behandelte Inhalte nur kurz verweisen.",
     "hinweis": "Versions-, Lizenz- und Supportstände mit Stand nennen; kennzeichne Unsicherheit; Menünamen und Befehle nicht erfinden.",
-    "status": "Lehrplan erstellt",
+    "status": "gepusht",
     "labor": "1x Microsoft-365-Testtenant (Test- oder Entwicklerlizenz); 1x Windows-11-Client-VM",
-    "repo": "cloud-identitaet-uebungen"
+    "repo": "cloud-identitaet-uebungen",
+    "ordner": "mfa-und-passwordless"
   },
   {
     "id": "A11",
@@ -3794,9 +3797,10 @@
     "themen": "Grundlagen, Zielbild und Kundenorientierung; Kommunikation mit Kunden; Anforderungsanalyse und Bedarfsermittlung; Servicequalität und SLA-Verständnis; Incident-, Request- und Problem-Kommunikation; Beschwerdemanagement und schwierige Situationen; Kundenorientierte technische Dokumentation; Beratung, Erwartungsmanagement und Lösungsdesign; Zusammenarbeit, Rollen und Schnittstellen; Feedback, kontinuierliche Verbesserung und Servicekultur; Praxislabs und typische Kundensituationen; Dokumentation, Prüfung und Roadmap",
     "abgrenzung": "",
     "hinweis": "Quellen angeben; kennzeichne Unsicherheit; Zahlen und Beispiele nicht erfinden; Beispiele mit fiktiven Unternehmen.",
-    "status": "Lehrplan erstellt",
+    "status": "gepusht",
     "labor": "kein technisches Labor nötig; Fallstudien, Vorlagen und Dokumentationsaufgaben mit fiktiven Unternehmen",
-    "repo": "it-betrieb-uebungen"
+    "repo": "it-betrieb-uebungen",
+    "ordner": "kundenorientierung"
   },
   {
     "id": "F50",
