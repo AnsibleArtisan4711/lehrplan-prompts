@@ -1,5 +1,14 @@
 # Änderungen
 
+## 2026-12-03 (P74, P75, A10 und F49 ausgearbeitet)
+
+- Neu: Lehrpläne `P74-sharepoint-online-administration-und-support.md` (8 Module, 48 UE), `P75-microsoft-365-anwendersupport.md` (8 Module, 45 UE), `A10-mfa-und-passwordless.md` (8 Module, 33 UE) und `F49-kundenorientierung.md` (8 Module, 32 UE), jeweils zu 45 Minuten je UE. P74 und P75 sind neu in `daten/kurse.json`; alle vier stehen auf `Lehrplan erstellt`. Die Übungsreihen liegen lokal in `cloud-identitaet-uebungen` (P74, P75, A10) und `it-betrieb-uebungen` (F49) und sind noch nicht gepusht.
+- F49: Feld `repo` von `wirtschaft-und-steuer-uebungen` auf `it-betrieb-uebungen` geändert.
+- A10 und F49 sind bewusst kompakter als der Themenumfang in `daten/kurse.json` (dort je 12 Themen); die Abweichungen stehen in `lehrplan-korrekturen.md` der Kurse. Priorität und Themengebiet von P74 und P75 sind ein Vorschlag.
+- Neuer Standard für Übungen: je Modul Hintergrund und ausführliche Schritt-für-Schritt-Anleitung (Oberfläche und, wo vorhanden, Kommandozeile).
+- Prüfstand ehrlich: Nichts wurde in einem Tenant oder an Geräten ausgeführt. Ein Teil der Angaben ist gegen Microsoft Learn abgeglichen, der Rest ist Fachwissen und Entwurf; F49 wurde ohne gelesene Quelle erstellt.
+- Die Lehrpläne wurden von AnsibleArtisan4711 noch nicht fachlich geprüft.
+
 ## 2026-11-29 (A26, A11, N33 und N34 gepusht)
 
 - A26, A11, N33 und N34 stehen auf `gepusht`: Die Übungsreihen liegen in A26 in `it-sicherheit-uebungen/comptia-security-plus`; A11 in `cloud-identitaet-uebungen/microsoft-defender`; N33 in `it-betrieb-uebungen/jira-service-management`; N34 in `it-betrieb-uebungen/servicenow`. Das Feld `ordner` ist gesetzt, die README-Tabellen wurden mit `python tools/build_prompts.py` neu erzeugt.
