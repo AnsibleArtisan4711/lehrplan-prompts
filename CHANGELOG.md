@@ -1,5 +1,11 @@
 # Änderungen
 
+## 2026-12-04 (P76 gepusht)
+
+- P76 steht auf `gepusht`: Die Übungsreihe liegt in `cloud-identitaet-uebungen/microsoft-365-admin-center`. Das Feld `ordner` ist gesetzt, die README-Tabellen wurden mit `python tools/build_prompts.py` neu erzeugt.
+- Modul 09, Aufgabe 3: Hinweis ergänzt, das Testteam bei Bedarf zuerst anzulegen.
+- Der Prüfstand ist unverändert (siehe Eintrag „ausgearbeitet“): nichts in einem Tenant ausgeführt, keine fachliche Prüfung durch AnsibleArtisan4711.
+
 ## 2026-12-04 (P76 ausgearbeitet)
 
 - Neu: Lehrplan `P76-microsoft-365-admin-center.md` (9 Module, 40 UE zu 45 Minuten) und Eintrag P76 in `daten/kurse.json`, Status `Lehrplan erstellt`. Die Übungsreihe liegt lokal in `cloud-identitaet-uebungen/microsoft-365-admin-center` und ist noch nicht gepusht.

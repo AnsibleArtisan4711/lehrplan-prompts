@@ -1286,9 +1286,10 @@
     "themen": "Orientierung, Rollen und geringste Rechte; Microsoft 365 Admin Center; Entra Admin Center und Protokolle; Exchange Admin Center und Message trace; SharePoint Admin Center und Freigabe; Teams Admin Center und Richtlinien; Defender und Purview; Betrieb und Monitoring; Fallstudien aus dem Support",
     "abgrenzung": "Intune (P29), Conditional Access (A08), vertiefte Exchange-Administration (P37), SharePoint-Verwaltung (P74), Anwendersupport am Gerät (P75), Zertifizierungsvorbereitung (A12)",
     "hinweis": "Versions-, Lizenz- und Supportstände mit Stand nennen; kennzeichne Unsicherheit; Menünamen und Befehle nicht erfinden.",
-    "status": "Lehrplan erstellt",
+    "status": "gepusht",
     "labor": "1x Microsoft-365-Testtenant (Test- oder Entwicklerlizenz); 1x Windows-11-Client; Webbrowser; PowerShell",
-    "repo": "cloud-identitaet-uebungen"
+    "repo": "cloud-identitaet-uebungen",
+    "ordner": "microsoft-365-admin-center"
   },
   {
     "id": "A01",
