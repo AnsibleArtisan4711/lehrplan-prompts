@@ -1,5 +1,12 @@
 # Änderungen
 
+## 2026-12-04 (P76 ausgearbeitet)
+
+- Neu: Lehrplan `P76-microsoft-365-admin-center.md` (9 Module, 40 UE zu 45 Minuten) und Eintrag P76 in `daten/kurse.json`, Status `Lehrplan erstellt`. Die Übungsreihe liegt lokal in `cloud-identitaet-uebungen/microsoft-365-admin-center` und ist noch nicht gepusht.
+- Priorität und Themengebiet sind ein Vorschlag.
+- Prüfstand ehrlich: Nichts wurde in einem Tenant ausgeführt. Ein Teil der Angaben ist gegen Auszüge aus Microsoft Learn abgeglichen, der Rest ist Fachwissen und Entwurf (siehe `befehle-nicht-bestaetigt.md` des Kurses).
+- Der Lehrplan wurde von AnsibleArtisan4711 noch nicht fachlich geprüft.
+
 ## 2026-12-03 (P74, P75, A10 und F49 gepusht)
 
 - P74, P75, A10 und F49 stehen auf `gepusht`: Die Übungsreihen liegen in P74 in `cloud-identitaet-uebungen/sharepoint-online-administration-und-support`; P75 in `cloud-identitaet-uebungen/microsoft-365-anwendersupport`; A10 in `cloud-identitaet-uebungen/mfa-und-passwordless`; F49 in `it-betrieb-uebungen/kundenorientierung`. Das Feld `ordner` ist gesetzt, die README-Tabellen wurden mit `python tools/build_prompts.py` neu erzeugt.

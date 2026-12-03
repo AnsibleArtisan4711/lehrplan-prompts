@@ -1275,6 +1275,22 @@
     "ordner": "microsoft-365-anwendersupport"
   },
   {
+    "id": "P76",
+    "prio": "A",
+    "gruppe": "Identität, Zugriff & Microsoft 365",
+    "titel": "Microsoft-365-Admin-Center",
+    "slug": "microsoft-365-admin-center",
+    "umfang": "gross",
+    "fokus": "Microsoft 365, Entra, Exchange, SharePoint, Teams, Defender, Purview, Service health, Usage reports",
+    "vorkenntnisse": "Sicherer Umgang mit dem Browser; Begriffe Benutzer, Gruppe und Lizenz",
+    "themen": "Orientierung, Rollen und geringste Rechte; Microsoft 365 Admin Center; Entra Admin Center und Protokolle; Exchange Admin Center und Message trace; SharePoint Admin Center und Freigabe; Teams Admin Center und Richtlinien; Defender und Purview; Betrieb und Monitoring; Fallstudien aus dem Support",
+    "abgrenzung": "Intune (P29), Conditional Access (A08), vertiefte Exchange-Administration (P37), SharePoint-Verwaltung (P74), Anwendersupport am Gerät (P75), Zertifizierungsvorbereitung (A12)",
+    "hinweis": "Versions-, Lizenz- und Supportstände mit Stand nennen; kennzeichne Unsicherheit; Menünamen und Befehle nicht erfinden.",
+    "status": "Lehrplan erstellt",
+    "labor": "1x Microsoft-365-Testtenant (Test- oder Entwicklerlizenz); 1x Windows-11-Client; Webbrowser; PowerShell",
+    "repo": "cloud-identitaet-uebungen"
+  },
+  {
     "id": "A01",
     "prio": "C",
     "gruppe": "Windows, Client & Betriebssysteme",
