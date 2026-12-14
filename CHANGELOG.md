@@ -1,5 +1,11 @@
 # Änderungen
 
+## 2026-12-14 (Schritt-für-Schritt-Anleitungen nachgerüstet)
+
+- Die Übungsreihen von 18 bereits veröffentlichten Kursen haben jetzt je Modul eine eigene Übung mit Schritt-für-Schritt-Anleitung. Erste Lieferung: P44, E03, P45, P54, P02, K01, K04, K09, K14. Zweite Lieferung: A01 (`betriebssysteme`), P28 (`comptia-tech-itf`), A08 (`conditional-access`), P29 (`intune`), A11 (`microsoft-defender`), P37 (`exchange`), N34 (`servicenow`), `git-versionskontrolle` und `python-automatisierung`.
+- Keine Änderung an `daten/kurse.json`: Alle Statuswerte stimmen weiter mit dem Stand auf GitHub überein (245 Kurse: 153 offen, 92 gepusht); die README-Tabellen blieben unverändert.
+- Der Prüfstand steht je Kurs in `befehle-nicht-bestaetigt.md`: Skripte der Python- und CompTIA-Kurse liefen im Container, Tenants (Entra, Intune, Defender, Exchange) und ServiceNow nicht. Keine fachliche Prüfung durch AnsibleArtisan4711.
+
 ## 2026-12-04 (P76 gepusht)
 
 - P76 steht auf `gepusht`: Die Übungsreihe liegt in `cloud-identitaet-uebungen/microsoft-365-admin-center`. Das Feld `ordner` ist gesetzt, die README-Tabellen wurden mit `python tools/build_prompts.py` neu erzeugt.
