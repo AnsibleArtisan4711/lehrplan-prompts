@@ -2822,9 +2822,10 @@
     "themen": "Grundlagen, Einsatzszenarien und Confluence-Zielbild; Spaces, Seitenstruktur und Navigation; Seitenbearbeitung, Templates und Content-Qualität; Dokumentation, Runbooks und Wissensmanagement; Berechtigungen, Security und Datenschutz; Zusammenarbeit, Reviews und Freigabeprozesse; Jira-Integration und Atlassian-Ökosystem; Administration, Governance und Betriebsmodell; Suchen, Metadaten und Auffindbarkeit; Migration, Import und Content-Lifecycle; Automation, APIs und Reporting; Kosten, Skalierung, Resilienz und Roadmap",
     "abgrenzung": "",
     "hinweis": "Versions-, Lizenz- und Supportstände mit Stand nennen; kennzeichne Unsicherheit; Menünamen und Befehle nicht erfinden.",
-    "status": "offen",
+    "status": "gepusht",
     "labor": "1x Linux-Server-VM oder Testinstanz des Anbieters; Fallstudien und Vorlagen mit fiktiven Unternehmen",
-    "repo": "it-betrieb-uebungen"
+    "repo": "it-betrieb-uebungen",
+    "ordner": "confluence"
   },
   {
     "id": "N42",

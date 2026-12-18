@@ -1,5 +1,10 @@
 # Änderungen
 
+## 2026-12-18 (N41 gepusht)
+
+- N41 steht auf `gepusht`: Die Übungsreihe liegt in `it-betrieb-uebungen/confluence`, das Feld `ordner` ist gesetzt, die README-Tabellen wurden mit `python tools/build_prompts.py` neu erzeugt (245 Kurse).
+- Am selben Tag wurden neun weitere Kurse nachgerüstet (Schritt für Schritt je Modul): A22 `firewall-netzwerkdesign-und-dmz`, P64 `penetrationstest-grundlagen`, P33 `nas-san-iscsi-und-raid`, P23 `cloud-init-und-vm-vorlagen`, P19 `zentrales-logging-mit-graylog-und-elastic-stack`, P36 `notfallplanung-und-dr`, P60 `failover-clustering-und-hochverfuegbarkeit`, P32 `sql-server-administration`, P66 `windows-ereignisweiterleitung-und-ereignisprotokolle`. Keine Änderung an deren Status.
+
 ## 2026-12-18 (N41 Confluence ausgearbeitet)
 
 - Neu: Lehrplan `lehrplaene/N41-confluence.md` (12 Module, 105 UE zu 45 Minuten) und die Übungsreihe `it-betrieb-uebungen/confluence`. Es gibt für N41 keinen Excel-Lehrplan; Module, Prioritäten (5 × 1, 6 × 2, 1 × 3) und UE sind ein Vorschlag der Ausarbeitung nach dem Prompt, die Einheiten entsprechen den acht Schritten der Skripte.
