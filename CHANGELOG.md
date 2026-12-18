@@ -1,5 +1,11 @@
 # Änderungen
 
+## 2026-12-18 (N41 Confluence ausgearbeitet)
+
+- Neu: Lehrplan `lehrplaene/N41-confluence.md` (12 Module, 105 UE zu 45 Minuten) und die Übungsreihe `it-betrieb-uebungen/confluence`. Es gibt für N41 keinen Excel-Lehrplan; Module, Prioritäten (5 × 1, 6 × 2, 1 × 3) und UE sind ein Vorschlag der Ausarbeitung nach dem Prompt, die Einheiten entsprechen den acht Schritten der Skripte.
+- `daten/kurse.json`: unverändert; N41 wird nach dem Push auf `gepusht` gesetzt (Feld `ordner`: `confluence`).
+- Prüfstand ehrlich: Python- und SQLite-Modell mit einem erfundenen Wiki (6 Spaces, 21 Seiten) und einem lokalen Mock-Server; es lief kein Confluence und kein Jira; CQL steht nur als Text. Für Teil B wurden drei Atlassian-Seiten als Suchauszug gelesen (Space anlegen, Seitenbeschränkungen, Labels), nicht ausgeführt.
+
 ## 2026-12-14 (Schritt-für-Schritt-Anleitungen nachgerüstet)
 
 - Die Übungsreihen von 18 bereits veröffentlichten Kursen haben jetzt je Modul eine eigene Übung mit Schritt-für-Schritt-Anleitung. Erste Lieferung: P44, E03, P45, P54, P02, K01, K04, K09, K14. Zweite Lieferung: A01 (`betriebssysteme`), P28 (`comptia-tech-itf`), A08 (`conditional-access`), P29 (`intune`), A11 (`microsoft-defender`), P37 (`exchange`), N34 (`servicenow`), `git-versionskontrolle` und `python-automatisierung`.
